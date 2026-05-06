@@ -5,40 +5,68 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Noel B Augustine - Portfolio</title>
     <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
 </head>
 <body>
     <header>
-        <h1>Noel B Augustine</h1>
-        <p>Portfolio Website</p>
+        <nav>
+            <div class="nav-container">
+                <h1 class="logo">Noel B Augustine</h1>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#hobbies">Hobbies</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
     </header>
-    <nav>
-        <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#hobbies">Hobbies</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
     <main>
-        <section id="about">
-            <h2>About Me</h2>
-            <p>Hello! I'm Noel B Augustine, a passionate computer science student currently pursuing my B.Tech degree.</p>
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <h2>Welcome to My Portfolio</h2>
+                <p>Exploring the world of Computer Science</p>
+            </div>
         </section>
-        <section id="education">
-            <h2>Education</h2>
-            <p>I am currently pursuing B.Tech in Computer Science.</p>
+        <section id="about" class="section">
+            <div class="container">
+                <h2>About Me</h2>
+                <p>Hello! I'm Noel B Augustine, a passionate computer science student currently pursuing my B.Tech degree. I love diving into new technologies and solving problems through code.</p>
+            </div>
         </section>
-        <section id="hobbies">
-            <h2>Hobbies</h2>
-            <p>My hobbies include day dreaming.</p>
+        <section id="education" class="section">
+            <div class="container">
+                <h2>Education</h2>
+                <div class="card">
+                    <h3>B.Tech in Computer Science</h3>
+                    <p>Currently pursuing my Bachelor's degree in Computer Science, focusing on software development, algorithms, and emerging technologies.</p>
+                </div>
+            </div>
         </section>
-        <section id="contact">
-            <h2>Contact</h2>
-            <p>You can reach me at [your email] or [your phone].</p>
+        <section id="hobbies" class="section">
+            <div class="container">
+                <h2>Hobbies</h2>
+                <div class="card">
+                    <h3>Day Dreaming</h3>
+                    <p>I enjoy letting my mind wander, imagining new ideas and possibilities. It's my way of sparking creativity and innovation.</p>
+                </div>
+            </div>
+        </section>
+        <section id="contact" class="section">
+            <div class="container">
+                <h2>Contact</h2>
+                <p>Get in touch with me!</p>
+                <div class="contact-info">
+                    <p>Email: [your.email@example.com]</p>
+                    <p>Phone: [Your Phone Number]</p>
+                </div>
+            </div>
         </section>
     </main>
     <footer>
-        <p>&copy; 2026 Noel B Augustine</p>
+        <div class="container">
+            <p>&copy; 2026 Noel B Augustine. All rights reserved.</p>
+        </div>
     </footer>
     <script src="script.js"></script>
 </body>
