@@ -8,9 +8,10 @@
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
 </head>
 <body>
+    <canvas id="particle-canvas"></canvas>
     <header>
         <nav>
-            <div class="nav-container">
+            <div class="nav-container glass">
                 <h1 class="logo">Noel B Augustine</h1>
                 <ul class="nav-links">
                     <li><a href="#about">About</a></li>
@@ -23,7 +24,7 @@
     </header>
     <main>
         <section id="hero" class="hero">
-            <div class="hero-content">
+            <div class="hero-content glass">
                 <h2>Welcome to My Portfolio</h2>
                 <p>Exploring the world of Computer Science</p>
             </div>
@@ -31,13 +32,16 @@
         <section id="about" class="section">
             <div class="container">
                 <h2>About Me</h2>
-                <p>Hello! I'm Noel B Augustine, a passionate computer science student currently pursuing my B.Tech degree. I love diving into new technologies and solving problems through code.</p>
+                <div class="card glass">
+                    <h3>Hello!</h3>
+                    <p>I'm Noel B Augustine, a passionate computer science student currently pursuing my B.Tech degree. I love diving into new technologies and solving problems through code.</p>
+                </div>
             </div>
         </section>
         <section id="education" class="section">
             <div class="container">
                 <h2>Education</h2>
-                <div class="card">
+                <div class="card glass">
                     <h3>B.Tech in Computer Science</h3>
                     <p>Currently pursuing my Bachelor's degree in Computer Science, focusing on software development, algorithms, and emerging technologies.</p>
                 </div>
@@ -46,7 +50,7 @@
         <section id="hobbies" class="section">
             <div class="container">
                 <h2>Hobbies</h2>
-                <div class="card">
+                <div class="card glass">
                     <h3>Day Dreaming</h3>
                     <p>I enjoy letting my mind wander, imagining new ideas and possibilities. It's my way of sparking creativity and innovation.</p>
                 </div>
@@ -56,15 +60,18 @@
             <div class="container">
                 <h2>Contact</h2>
                 <p>Get in touch with me!</p>
-                <div class="contact-info">
-                    <p>Email: [your.email@example.com]</p>
-                    <p>Phone: [Your Phone Number]</p>
+                <div class="contact-card glass">
+                    <div class="contact-info">
+                        <p>Email: [your.email@example.com]</p>
+                        <p>Phone: [Your Phone Number]</p>
+                    </div>
                 </div>
             </div>
         </section>
     </main>
     <footer>
         <div class="container">
+            <div class="footer-content glass">
             <p>&copy; 2026 Noel B Augustine. All rights reserved.</p>
         </div>
     </footer>
