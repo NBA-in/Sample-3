@@ -12,7 +12,6 @@ body {
     color: #333;
     background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
     overflow-x: hidden;
-    cursor: none; /* Hide default cursor */
 }
 
 #particle-canvas {
@@ -22,7 +21,6 @@ body {
     width: 100%;
     height: 100%;
     z-index: -1;
-    cursor: none;
 }
 
 /* Custom cursor effect */
